@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glint & Grace Jewellery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <h1>Glint & Grace</h1>
+            <p>Artisan jewellery for every moment</p>
+        </div>
+        <nav class="nav-links">
+            <a href="#collections">Collections</a>
+            <a href="#featured">Featured</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-copy">
+            <span>New Arrivals</span>
+            <h2>Timeless jewellery with modern sparkle</h2>
+            <p>Discover handcrafted necklaces, rings, and earrings made from ethically sourced materials.</p>
+            <a class="btn" href="#collections">Shop the Collection</a>
+        </div>
+        <div class="hero-image">
+            <img src="./img1.png" alt="Jewellery showcase">
+        </div>
+    </section>
+
+    <section id="featured" class="featured-grid">
+        <article class="card">
+            <img src="./img1.png" alt="Elegant ring">
+            <h3>Serenity Ring</h3>
+            <p>Delicate band with a brilliant center stone, perfect for everyday luxury.</p>
+        </article>
+        <article class="card">
+            <img src="./img1.png" alt="Statement necklace">
+            <h3>Luna Necklace</h3>
+            <p>Layered gold necklace with luminous pendants for a subtle statement.</p>
+        </article>
+        <article class="card">
+            <img src="./img1.png" alt="Chic earrings">
+            <h3>Aurora Hoops</h3>
+            <p>Lightweight, handcrafted hoops designed to elevate every look.</p>
+        </article>
+    </section>
+
+    <section id="collections" class="collections">
+        <div class="collection-text">
+            <h2>Explore our collections</h2>
+            <p>From bridal sets to everyday essentials, our curated collections are designed to celebrate your style.</p>
+        </div>
+        <div class="collection-cards">
+            <div class="mini-card">
+                <h4>Bridal</h4>
+                <p>Elegant designs for your most memorable day.</p>
+            </div>
+            <div class="mini-card">
+                <h4>Minimal</h4>
+                <p>Clean silhouettes for modern wardrobe staples.</p>
+            </div>
+            <div class="mini-card">
+                <h4>Statement</h4>
+                <p>Bold pieces that catch the light and attention.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-us">
+        <h2>Crafted with intention</h2>
+        <p>Each piece is artisan-made using premium metals and gemstones. We believe jewellery should feel personal, timeless, and effortlessly beautiful.</p>
+    </section>
+
+    <section id="enquiry" class="chatboard">
+        <div class="chatboard-header">
+            <div>
+                <h2>Book a specific item</h2>
+                <p>Send your enquiry via WhatsApp or call to book directly.</p>
+            </div>
+            <div class="chatboard-phone">Enquire on: <a href="tel:7569815011">7569815011</a></div>
+        </div>
+        <div class="chatboard-body">
+            <div class="chat-message bot">
+                <span>Hi there! Share the item name or code you'd like to book.</span>
+            </div>
+            <form class="chat-form" action="mailto:hello@glintgrace.com" method="GET" enctype="text/plain">
+                <label for="item-request">Item to book</label>
+                <input id="item-request" type="text" name="item" placeholder="Example: Aurora Hoops" required>
+                <label for="customer-note">Your name or note</label>
+                <input id="customer-note" type="text" name="note" placeholder="Your name or special request">
+                <button type="submit" class="btn">Send enquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="contact" class="site-footer">
+        <div>
+            <h3>Stay in touch</h3>
+            <p>Sign up for new launches, styling tips, and seasonal offers.</p>
+        </div>
+        <a class="btn btn-outline" href="mailto:hello@glintgrace.com">Contact Us</a>
+    </footer>
+</body>
+</html>

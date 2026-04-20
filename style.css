@@ -1,0 +1,369 @@
+:root {
+    --bg: #fdf8f6;
+    --surface: #ffffff;
+    --text: #2b2621;
+    --muted: #7a6f69;
+    --accent: #b5835a;
+    --accent-dark: #8f5a38;
+    --shadow: 0 20px 40px rgba(43, 38, 33, 0.08);
+    --radius: 28px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, rgba(181, 131, 90, 0.12), transparent 35%),
+        var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.site-header {
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 1.75rem;
+    letter-spacing: 1px;
+}
+
+.brand p {
+    margin: 0.35rem 0 0;
+    color: var(--muted);
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    padding: 2.5rem 2rem 1.5rem;
+    min-height: calc(100vh - 90px);
+}
+
+.hero-copy span {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: var(--accent-dark);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.hero-copy h2 {
+    margin: 0 0 1.5rem;
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    line-height: 1.05;
+}
+
+.hero-copy p {
+    max-width: 42rem;
+    color: var(--muted);
+    margin-bottom: 2rem;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent);
+    color: white;
+    padding: 0.95rem 1.75rem;
+    border-radius: 999px;
+    font-weight: 700;
+    box-shadow: var(--shadow);
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    background: var(--accent-dark);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid var(--accent-dark);
+    color: var(--text);
+}
+
+.hero-image {
+    width: min(100%, 520px);
+    justify-self: center;
+}
+
+.hero-image img {
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: transform 0.35s ease;
+}
+
+.hero-image img:hover {
+    transform: translateY(-10px) scale(1.01);
+}
+
+.featured-grid,
+.collections,
+.about-us,
+.site-footer {
+    padding: 2rem;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background: var(--surface);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.card img {
+    border-radius: 22px;
+    width: 100%;
+    object-fit: cover;
+    min-height: 260px;
+    margin-bottom: 1.25rem;
+}
+
+.card h3 {
+    margin: 0 0 0.85rem;
+    font-size: 1.25rem;
+}
+
+.card p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.collections {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.collection-text h2,
+.about-us h2 {
+    margin: 0 0 1rem;
+    font-size: 2rem;
+}
+
+.collection-text p,
+.about-us p,
+.site-footer p {
+    color: var(--muted);
+    max-width: 42rem;
+}
+
+.collection-cards {
+    display: grid;
+    gap: 1rem;
+}
+
+.mini-card {
+    background: var(--surface);
+    border-radius: 24px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+}
+
+.mini-card h4 {
+    margin: 0 0 0.6rem;
+}
+
+.site-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(135deg, rgba(181, 131, 90, 0.08), transparent 50%);
+    border-radius: 32px;
+    margin: 2rem;
+}
+
+.site-footer h3 {
+    margin: 0 0 0.5rem;
+}
+
+.chatboard {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 32px;
+    padding: 2rem;
+    margin: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.chatboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.25rem;
+}
+
+.chatboard-header h2 {
+    margin: 0;
+    font-size: 1.85rem;
+}
+
+.chatboard-header p {
+    margin: 0.5rem 0 0;
+    color: var(--muted);
+}
+
+.chatboard-phone {
+    font-weight: 700;
+    color: var(--accent-dark);
+}
+
+.chatboard-phone a {
+    color: var(--accent-dark);
+}
+
+.chatboard-body {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.chat-message {
+    max-width: 34rem;
+    background: #fff8f3;
+    border: 1px solid rgba(181, 131, 90, 0.18);
+    border-radius: 24px;
+    padding: 1rem 1.25rem;
+    color: var(--text);
+}
+
+.chat-message.bot {
+    background: #fbf2ed;
+}
+
+.chat-form {
+    display: grid;
+    gap: 1rem;
+}
+
+.chat-form label {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.chat-form input {
+    width: 100%;
+    padding: 0.95rem 1rem;
+    border: 1px solid rgba(43, 38, 33, 0.15);
+    border-radius: 18px;
+    font-size: 1rem;
+}
+
+.chat-form button {
+    width: fit-content;
+}
+
+@media (max-width: 1040px) {
+    .hero,
+    .collections {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .site-header,
+    .hero,
+    .collections,
+    .site-footer {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .hero-copy h2 {
+        font-size: 2.5rem;
+    }
+
+    .featured-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        gap: 1rem;
+        margin: 1.5rem;
+    }
+}
+
+@media (max-width: 520px) {
+    .site-header,
+    .hero,
+    .featured-grid,
+    .collections,
+    .about-us,
+    .site-footer,
+    .chatboard {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .hero-copy h2 {
+        font-size: 2rem;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
